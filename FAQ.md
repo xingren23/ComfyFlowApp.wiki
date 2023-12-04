@@ -14,3 +14,8 @@ Welcome to the ComfyFlowApp wiki!
 ![image](https://github.com/xingren23/ComfyFlowApp/assets/3837202/70027daf-8477-41bf-9d22-0c702549221f)
 
 工作流包含不支持的Preview节点，可以将Preview节点删除，重新运行工作流生成图片来构建应用；
+
+4）问题：如何将我的应用启动后显示localhost地址，如何分享给别人使用？
+
+默认应用启动地址是localhost，可以通过修改环境变量将地址修改为本机的局域网IP地址，让局域网的其他用户可以访问，如：
+set STREAMLIT_SERVER_ADDRESS=192.168.1.100
