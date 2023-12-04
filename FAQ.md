@@ -19,3 +19,9 @@ Welcome to the ComfyFlowApp wiki!
 
 默认应用启动地址是localhost，可以通过修改环境变量将地址修改为本机的局域网IP地址，让局域网的其他用户可以访问，如：
 set STREAMLIT_SERVER_ADDRESS=192.168.1.100
+
+5) 问题：创建应用，submit时报错
+![image](https://github.com/xingren23/ComfyFlowApp/assets/3837202/3c59ed42-ebf2-4acf-93ac-aaea828770d1)
+![image](https://github.com/xingren23/ComfyFlowApp/assets/3837202/7c403f5a-d182-4440-a0e7-5ed636951fbd)
+
+应用支持三个输入和一个输出，并至少需要配置一个输入选项；
