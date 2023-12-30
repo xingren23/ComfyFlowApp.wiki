@@ -1,4 +1,4 @@
-custom nodes update 2023-12-29
+custom nodes update 2023-12-30
 
 ```
 ├── ComfyMath
@@ -18,9 +18,11 @@ custom nodes update 2023-12-29
 ├── ComfyUI_FizzNodes
 ├── ComfyUI_IPAdapter_plus
 ├── ComfyUI_Noise
+├── ComfyUI_UltimateSDUpscale
 ├── ComfyUi_NNLatentUpscale
 ├── ComfyUi_PromptStylers
 ├── Derfuu_ComfyUI_ModdedNodes
+├── OneButtonPrompt
 ├── SeargeSDXL
 ├── cg-use-everywhere
 ├── clipseg.py
@@ -32,11 +34,12 @@ custom nodes update 2023-12-29
 ├── comfyui_segment_anything
 ├── comfyui_ws
 ├── efficiency-nodes-comfyui
+├── facerestore_cf
 ├── masquerade-nodes-comfyui
 ├── rgthree-comfy
 ├── sdxl_prompt_styler
 ├── stability-ComfyUI-nodes
 └── was-node-suite-comfyui
 
-36 directories, 1 file
+39 directories, 1 file
 ```
