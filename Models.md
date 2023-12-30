@@ -1,20 +1,23 @@
 ## models path
 
 ```
-.
 ├── checkpoints
 │   ├── DreamShaper8_LCM.safetensors
 │   ├── DreamShaper_8_pruned.safetensors
 │   ├── juggernautXL_version6Rundiffusion.safetensors
 │   ├── majicmixRealistic_v6.safetensors
 │   ├── realisticVisionV51_v51VAE.safetensors
+│   ├── sakuramix_v50.safetensors
 │   ├── sd_xl_base_1.0.safetensors
 │   ├── sd_xl_refiner_1.0.safetensors
+│   ├── svd_xt.safetensors
 │   └── v1-5-pruned-emaonly.safetensors
 ├── clip
 ├── clip_vision
 │   ├── ip_adapter_sdxl_image_encoder.safetensors
 │   └── pytorch_model.bin
+├── clipseg
+│   └── models--CIDAS--clipseg-rd64-refined
 ├── configs
 │   ├── anything_v3.yaml
 │   ├── v1-inference.yaml
@@ -32,13 +35,16 @@
 │   ├── control-lora-depth-rank256.safetensors
 │   ├── control-lora-openposeXL2-rank256.safetensors
 │   ├── control_v11f1e_sd15_tile.pth
-│   ├── control_v11f1p_sd15_depth.pth
 │   ├── control_v11p_sd15_canny.pth
+│   ├── control_v11p_sd15_depth.pth
 │   ├── control_v11p_sd15_openpose.pth
 │   ├── control_v11p_sd15s2_lineart_anime.pth
+│   ├── control_v1p_sd15_qrcode.safetensors
+│   ├── control_v1p_sd15_qrcode_monster.safetensors
 │   └── t2i-adapter_xl_canny.safetensors
 ├── diffusers
 ├── embeddings
+├── facedetection
 ├── facerestore_models
 ├── gligen
 ├── hypernetworks
@@ -56,6 +62,7 @@
 ├── mmdets
 │   └── bbox
 ├── onnx
+│   └── isnet-general-use.onnx
 ├── reactor
 │   └── faces
 ├── rembg
@@ -66,17 +73,18 @@
 ├── style_models
 ├── ultralytics
 │   ├── bbox
-│   │   ├── face_yolov8m.pt
-│   │   └── hand_yolov8s.pt
 │   └── segm
-│       └── person_yolov8m-seg.pt
 ├── unet
 ├── upscale_models
 │   ├── RealESRGAN_x4plus.pth
 ├── vae
+│   ├── animevae.pt
+│   ├── animevae.pt:Zone.Identifier
 │   ├── sdxl_vae.safetensors
 │   └── vae-ft-mse-840000-ema-pruned.safetensors
 └── vae_approx
+
+31 directories, 66 files
 ```
 
 
