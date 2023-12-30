@@ -1,4 +1,4 @@
-## models path
+## models path update 2023-12-30
 
 ```
 ├── checkpoints
